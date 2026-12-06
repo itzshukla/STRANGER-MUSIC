@@ -166,5 +166,5 @@ Bot also Supported with Channels. Just add bot and assistant to the Channel as A
 ### Credits : 
 
 - [Shashank Shukla](https://github.com/itzshukla)
-- [Telegram](https://t.me/SHASHANKDEVS)
+- [Telegram](https://t.me/AmShashank)
 - Everyone In This Journey !
